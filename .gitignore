@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/
+.env
+.DS_Store
+logs/*.log
+database/*.db-shm
+database/*.db-wal
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+.venv/
+venv/

@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #071422 0%, #03060b 42%, #02050a 100%);
+  color: #f8fafc;
+  font-family: Inter, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+.panel {
+  @apply rounded-[24px] border border-obsidian-border bg-obsidian-panel shadow-terminal;
+}
+
+.metric-tile {
+  @apply panel;
+}
+
+button, select, input {
+  font-family: inherit;
+}

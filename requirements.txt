@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic[email]
+pandas
+numpy
+plotly
+python-dotenv
+yfinance
+requests
+ta
+scikit-learn
+pandas-datareader
+apscheduler

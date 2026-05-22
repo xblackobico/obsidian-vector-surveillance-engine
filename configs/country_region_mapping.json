@@ -1,0 +1,172 @@
+{
+  "countries": {
+    "United States": {
+      "region": "North America",
+      "development_class": "Developed Markets"
+    },
+    "Canada": {
+      "region": "North America",
+      "development_class": "Developed Markets"
+    },
+    "United Kingdom": {
+      "region": "Europe",
+      "development_class": "Developed Markets"
+    },
+    "Germany": {
+      "region": "Europe",
+      "development_class": "Developed Markets"
+    },
+    "France": {
+      "region": "Europe",
+      "development_class": "Developed Markets"
+    },
+    "Netherlands": {
+      "region": "Europe",
+      "development_class": "Developed Markets"
+    },
+    "Switzerland": {
+      "region": "Europe",
+      "development_class": "Developed Markets"
+    },
+    "Japan": {
+      "region": "Asia",
+      "development_class": "Developed Markets"
+    },
+    "South Korea": {
+      "region": "Asia",
+      "development_class": "Developed Markets"
+    },
+    "Australia": {
+      "region": "Oceania",
+      "development_class": "Developed Markets"
+    },
+    "Taiwan": {
+      "region": "Asia",
+      "development_class": "Emerging Markets"
+    },
+    "India": {
+      "region": "Asia",
+      "development_class": "Emerging Markets"
+    },
+    "China": {
+      "region": "Asia",
+      "development_class": "Emerging Markets"
+    },
+    "Hong Kong": {
+      "region": "Asia",
+      "development_class": "Developed Markets"
+    },
+    "Brazil": {
+      "region": "Latin America",
+      "development_class": "Emerging Markets"
+    },
+    "Mexico": {
+      "region": "Latin America",
+      "development_class": "Emerging Markets"
+    },
+    "Argentina": {
+      "region": "Latin America",
+      "development_class": "Emerging Markets"
+    },
+    "Chile": {
+      "region": "Latin America",
+      "development_class": "Emerging Markets"
+    },
+    "Colombia": {
+      "region": "Latin America",
+      "development_class": "Emerging Markets"
+    },
+    "South Africa": {
+      "region": "Africa",
+      "development_class": "Emerging Markets"
+    },
+    "Nigeria": {
+      "region": "Africa",
+      "development_class": "Emerging Markets"
+    },
+    "Kenya": {
+      "region": "Africa",
+      "development_class": "Frontier Markets"
+    },
+    "Saudi Arabia": {
+      "region": "Middle East",
+      "development_class": "Emerging Markets"
+    },
+    "United Arab Emirates": {
+      "region": "Middle East",
+      "development_class": "Emerging Markets"
+    },
+    "Turkey": {
+      "region": "Europe",
+      "development_class": "Emerging Markets"
+    },
+    "Indonesia": {
+      "region": "Asia",
+      "development_class": "Emerging Markets"
+    },
+    "Malaysia": {
+      "region": "Asia",
+      "development_class": "Emerging Markets"
+    },
+    "Thailand": {
+      "region": "Asia",
+      "development_class": "Emerging Markets"
+    },
+    "Vietnam": {
+      "region": "Asia",
+      "development_class": "Frontier Markets"
+    },
+    "Philippines": {
+      "region": "Asia",
+      "development_class": "Emerging Markets"
+    },
+    "Poland": {
+      "region": "Europe",
+      "development_class": "Emerging Markets"
+    },
+    "Czech Republic": {
+      "region": "Europe",
+      "development_class": "Emerging Markets"
+    },
+    "Hungary": {
+      "region": "Europe",
+      "development_class": "Emerging Markets"
+    },
+    "Singapore": {
+      "region": "Asia",
+      "development_class": "Developed Markets"
+    },
+    "Israel": {
+      "region": "Middle East",
+      "development_class": "Developed Markets"
+    }
+  },
+  "exchange_country_fallback": {
+    "NMS": "United States",
+    "NYQ": "United States",
+    "NGM": "United States",
+    "ASE": "United States",
+    "BTS": "United States",
+    "PCX": "United States",
+    "TOR": "Canada",
+    "VAN": "Canada",
+    "LSE": "United Kingdom",
+    "FRA": "Germany",
+    "PAR": "France",
+    "AMS": "Netherlands",
+    "EBS": "Switzerland",
+    "JPX": "Japan",
+    "OSA": "Japan",
+    "KSC": "South Korea",
+    "TAI": "Taiwan",
+    "TAO": "Taiwan",
+    "BSE": "India",
+    "NSI": "India",
+    "HKG": "Hong Kong",
+    "SHH": "China",
+    "SHZ": "China",
+    "SAO": "Brazil",
+    "MEX": "Mexico",
+    "JNB": "South Africa"
+  }
+}

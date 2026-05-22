@@ -1,0 +1,30 @@
+import axios from 'axios'
+
+const api = axios.create({ baseURL: '/' })
+
+export const fetchOverview = () => api.get('/overview').then((r) => r.data)
+export const fetchStocks = (params) => api.get('/stocks', { params }).then((r) => r.data)
+export const fetchFilters = () => api.get('/stocks/filters').then((r) => r.data)
+export const fetchStockDetail = (ticker) => api.get(`/stocks/${ticker}`).then((r) => r.data)
+export const fetchAlerts = () => api.get('/alerts').then((r) => r.data)
+export const fetchCalendar = () => api.get('/alerts/calendar').then((r) => r.data)
+export const createAlertRule = (payload) => api.post('/alerts/rules', payload).then((r) => r.data)
+export const updateAlertRule = (id, payload) => api.put(`/alerts/rules/${id}`, payload).then((r) => r.data)
+export const deleteAlertRule = (id) => api.delete(`/alerts/rules/${id}`).then((r) => r.data)
+export const fetchSectors = () => api.get('/sectors').then((r) => r.data)
+export const fetchSectorStocks = (sector) => api.get(`/sectors/${encodeURIComponent(sector)}/stocks`).then((r) => r.data)
+export const fetchWatchlist = () => api.get('/stocks/watchlist').then((r) => r.data)
+export const addWatchlist = (ticker) => api.post('/stocks/watchlist', { ticker }).then((r) => r.data)
+export const removeWatchlist = (ticker) => api.delete(`/stocks/watchlist/${ticker}`).then((r) => r.data)
+export const fetchReview = (ticker) => api.get(`/stocks/review/${ticker}`).then((r) => r.data)
+export const fetchResearchNotes = (ticker) => api.get('/research', { params: ticker ? { ticker } : {} }).then((r) => r.data)
+export const createResearchNote = (payload) => api.post('/research', payload).then((r) => r.data)
+export const updateResearchNote = (id, payload) => api.put(`/research/${id}`, payload).then((r) => r.data)
+export const deleteResearchNote = (id) => api.delete(`/research/${id}`).then((r) => r.data)
+
+export const fetchPortfolio = () => api.get('/portfolio').then((r) => r.data)
+export const createPortfolioTrade = (payload) => api.post('/portfolio/trades', payload).then((r) => r.data)
+export const updatePortfolioTrade = (id, payload) => api.put(`/portfolio/trades/${id}`, payload).then((r) => r.data)
+export const deletePortfolioTrade = (id) => api.delete(`/portfolio/trades/${id}`).then((r) => r.data)
+
+export const fetchHistory = (params) => api.get('/history', { params }).then((r) => r.data)
